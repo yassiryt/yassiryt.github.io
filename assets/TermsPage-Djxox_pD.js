@@ -1,0 +1,1 @@
+import{t as e}from"./vendor-react-C7X450cN.js";import{t}from"./LegalPage-DuIViESS.js";var n=e();function r(){return(0,n.jsx)(t,{kind:`terms`})}export{r as default};

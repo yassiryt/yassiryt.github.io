@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://xptm.me/fr</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/en</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/ar</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/fr/product</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/product"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/product"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/product"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/product"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/en/product</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/product"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/product"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/product"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/product"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/ar/product</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/product"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/product"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/product"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/product"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/fr/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/pricing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/pricing"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/pricing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/pricing"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/en/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/pricing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/pricing"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/pricing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/pricing"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/ar/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/pricing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/pricing"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/pricing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/pricing"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/fr/about</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/about"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/about"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/ar/about</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/about"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/fr/faq</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/faq"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/en/faq</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/faq"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/ar/faq</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/faq"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/faq"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/fr/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/contact"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/contact"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/ar/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/contact"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/fr/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/privacy"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/privacy"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/ar/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/privacy"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/fr/terms</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/terms"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/en/terms</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/terms"/>
+  </url>
+  <url>
+    <loc>https://xptm.me/ar/terms</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://xptm.me/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xptm.me/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://xptm.me/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xptm.me/terms"/>
+  </url>
+</urlset>

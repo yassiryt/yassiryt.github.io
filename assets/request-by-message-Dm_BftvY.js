@@ -1,0 +1,2 @@
+import{d as e,o as t}from"./index-CLVp1Tfj.js";import{n,s as r}from"./request-selection-C0ebx3jj.js";function i(i,a){let o=r[i],s=[e[i].requestMessage];return a&&s.push(n(o.accountCount,a.accounts,i),a.modules.map(e=>o.names[e][0]).join(`, `)),`${t}?text=${encodeURIComponent(s.filter(Boolean).join(`
+`))}`}export{i as t};
